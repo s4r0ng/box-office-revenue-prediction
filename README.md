@@ -140,4 +140,4 @@ Part A (the worldwide earnings model) originated from my certified project *"Thi
 
 ---
 
-*If you found this useful, feel free to ⭐ the repo or reach out on [LinkedIn](www.linkedin.com/in/sarang2mahajan) or drop a mail at sarangm.work@gmail.com.*
+*If you found this useful, feel free to ⭐ the repo or reach out on sarangm.work@gmail.com.*
